@@ -1,0 +1,22 @@
+/* The sign-in relay's one style sheet: system fonts, nothing fetched from elsewhere. */
+:root { color-scheme: light dark; }
+body { margin: 0; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f6f7f8; color: #16202a; }
+main { max-width: 30rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+h1 { font-size: 1.4rem; line-height: 1.25; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; }
+.muted { color: #5b6772; }
+.address { display: block; box-sizing: border-box; width: 100%; padding: .75rem; border: 1px solid #c5ccd3; border-radius: .5rem; background: #fff;
+  color: inherit; font: 15px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; word-break: break-all; }
+ul { padding: 0; list-style: none; }
+li.address { margin-bottom: .5rem; }
+textarea.address { resize: vertical; }
+.actions { display: flex; gap: .75rem; justify-content: flex-end; margin: 1.25rem 0; }
+button { font: inherit; padding: .7rem 1.1rem; border-radius: .5rem; border: 1px solid #9aa5af; background: #fff; color: inherit; cursor: pointer; }
+button.primary { background: #0b6b53; border-color: #0b6b53; color: #fff; }
+button:focus-visible { outline: 3px solid #5aa9ff; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #11161b; color: #e7ecf0; }
+  .muted { color: #9aa7b3; }
+  .address, button { background: #1b232b; border-color: #3a4651; }
+  button.primary { background: #17a37f; border-color: #17a37f; color: #06130f; }
+}

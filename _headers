@@ -1,0 +1,9 @@
+# Read by hosts that let a static site set headers (Cloudflare Pages, Netlify). GitHub Pages ignores it and serves it as a file:
+# there the pages' own <meta> policy and the script's frame check stand in (README.md).
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
